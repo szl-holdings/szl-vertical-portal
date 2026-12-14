@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "szl-vertical-portal"
+abstract: "All-verticals estate front door: 78 HF Spaces + 186 repos, measured census, fail-closed CI validator, self-hosted three.js"
+type: software
+authors:
+  - name: "SZL Holdings"
+repository-code: "https://github.com/szl-holdings/szl-vertical-portal"
+license: Apache-2.0
